@@ -1,0 +1,6 @@
+[
+  { "id": "1", "title": "Groceries", "amount": 54.2, "category": "Food", "date": "2026-12-20" },
+  { "id": "2", "title": "Bus pass", "amount": 30, "category": "Transport", "date": "2026-12-18" },
+  { "id": "3", "title": "Electricity bill", "amount": 72.5, "category": "Bills", "date": "2026-12-15" },
+  { "id": "4", "title": "Movie night", "amount": 18, "category": "Fun", "date": "2026-12-12" }
+]
